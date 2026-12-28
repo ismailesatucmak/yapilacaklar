@@ -83,4 +83,8 @@ To-Do/
 | POST    | `/api/categories`          | Yeni kategori ekle           |
 | DELETE  | `/api/categories/:id`      | Kategori sil                 |
 
+## Lisans
+
+Bu proje [MIT](LICENSE) lisansıyla paylaşılmıştır.
+
 **Geliştirici:** [İsmail Esat Uçmak](https://github.com/ismailesatucmak)
